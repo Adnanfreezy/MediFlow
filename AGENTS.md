@@ -1,0 +1,6 @@
+# MediFlow project instructions
+Scope v1.0 froze on 04 December 2026. Read [scope](docs/architecture/FROZEN_SCOPE.md), [ownership](docs/architecture/MODULE_OWNERSHIP.md) and [integration contracts](docs/architecture/INTEGRATION_CONTRACTS.md) before editing. Phase 0 requires team review before functional development.
+
+Use one Apache/PHP 8.x application, PDO and MySQL 8.x. Keep Bootstrap 5, jQuery and other licensed demonstration assets local. Use semantic HTML5, external CSS3, modular strict-mode JS, JSON AJAX, XML, SVG and captioned HTML5 video. Keep PHP handlers thin. Put state transitions in services, parameterized queries in repositories and escaped presentation in views. Share connection, layout, validators, session and access checks. Keep module-specific code under its owner.
+
+Check roles and resource ownership on every private request. Change state in a transaction using the agreed lock order. Include the event before commit. Use only synthetic records. Protect secrets and keep internal files outside public access. Explain schema/API changes to affected owners before editing. Use actual tests and real contributor identities. Obtain approval for destructive migrations, remote pushes, merges or releases.
