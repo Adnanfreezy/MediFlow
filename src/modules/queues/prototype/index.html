@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OPD queue · MediFlow</title><link href="style.css" rel="stylesheet"><script defer src="queue.js"></script>
+</head>
+<body><header>MediFlow <span>/ Outpatient department</span></header>
+<main><h1>OPD queue</h1><form id="controls"><label>View<select id="view"><option value="public">Public display</option><option value="patient">Patient status</option></select></label>
+<label>Sample<select id="sample"><option value="serving">Serving</option><option value="empty">Empty</option><option value="error">Failed request</option></select></label>
+<button>Refresh</button></form>
+<section aria-live="polite" aria-atomic="true" id="display"><h2>Loading queue…</h2></section>
+<noscript>Enable JavaScript to view the queue sample.</noscript></main></body></html>
